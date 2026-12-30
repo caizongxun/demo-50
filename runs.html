@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="alpine">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terrain & Passes — Kaltenhorn Alpine Resort</title>
+  <meta name="description" content="Kaltenhorn Alpine Resort: high-altitude Swiss ski domain, interactive lift pass & gear builder, and ski-in timber chalets.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('kaltenhorn_theme');
+        if (saved === 'alpine' || saved === 'timber' || saved === 'alpenglow') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="alpine-bar">
+    <div class="container alpine-bar-inner">
+      <div class="telemetry-pills mono">
+        <span class="telemetry-item"><span class="dot-live" aria-hidden="true"></span><strong>14 / 15</strong> Lifts Open</span>
+        <span class="telemetry-item">Summit <strong>3,240 m</strong> · -6&deg;C</span>
+        <span class="telemetry-item">24h Fresh <strong>+28 cm</strong></span>
+        <span class="telemetry-item">Base <strong>185 cm</strong></span>
+      </div>
+      <div class="telemetry-item mono">First Gondola <strong>08:15</strong> · Valais Alps</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html">
+        <svg class="brand-svg" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M6 21L34 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="19" y="15" width="6" height="5" rx="1.2" fill="var(--accent)"/>
+  <path d="M7 33L16 19L22 26L27 20L34 33H7Z" fill="currentColor"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-name">Kaltenhorn</span>
+          <span class="brand-sub">Alpine Resort · 3,240m</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">The Mountain</a>
+        <a class="nav-link" href="runs.html" aria-current="page">Terrain &amp; Passes</a>
+        <a class="nav-link" href="stay.html">Chalets &amp; Booking</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="theme-switcher" role="group" aria-label="Color theme">
+          <button type="button" class="theme-btn" data-theme-set="alpine" aria-pressed="true">Alpine</button>
+          <button type="button" class="theme-btn" data-theme-set="timber" aria-pressed="false">Timber</button>
+          <button type="button" class="theme-btn" data-theme-set="alpenglow" aria-pressed="false">Night</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile menu">
+    <div class="mobile-drawer-panel">
+      <div class="drawer-header">
+        <span class="brand-name">Kaltenhorn</span>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile navigation">
+        <a class="nav-link" href="index.html"><span>01 · The Mountain</span><span>&rarr;</span></a>
+        <a class="nav-link" href="runs.html" aria-current="page"><span>02 · Terrain &amp; Passes</span><span>&rarr;</span></a>
+        <a class="nav-link" href="stay.html"><span>03 · Chalets &amp; Booking</span><span>&rarr;</span></a>
+      </nav>
+      <div class="drawer-theme-group">
+        <span class="eyebrow">Surface Palette</span>
+        <div class="drawer-theme-row">
+          <button type="button" class="theme-btn" data-theme-set="alpine" aria-pressed="true">Alpine</button>
+          <button type="button" class="theme-btn" data-theme-set="timber" aria-pressed="false">Timber</button>
+          <button type="button" class="theme-btn" data-theme-set="alpenglow" aria-pressed="false">Night</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container page-banner-grid">
+        <div>
+          <span class="eyebrow">Page 02 · Terrain &amp; Lift Passes</span>
+          <h1>Filter open pistes &amp; price your ski week.</h1>
+          <p>Assemble your personal morning lap list, calculate multi-day lift passes, gear kits, and mountain guides, then send the bundle directly to the chalet reservation desk.</p>
+        </div>
+        <div class="banner-meta-box mono">
+          <div>
+            <span style="display:block;font-size:11px;color:var(--fg-muted);">MULTI-DAY SAVINGS</span>
+            <strong>4–5d: 8% · 6–7d: 14%</strong>
+          </div>
+          <div>
+            <span style="display:block;font-size:11px;color:var(--fg-muted);">FAMILY GROUP (4+)</span>
+            <strong>Extra 8% Bundle Off</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="trails-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Interactive Piste Matrix</span>
+            <h2 id="trails-heading">Today&rsquo;s featured runs &amp; morning lap planner.</h2>
+          </div>
+          <p class="section-lead">Filter by difficulty grade and add runs to calculate your planned vertical drop.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Filter trails by difficulty">
+            <button type="button" class="filter-pill" data-trail-filter="all" aria-pressed="true">All Trails (6)</button>
+            <button type="button" class="filter-pill" data-trail-filter="blue" aria-pressed="false">Blue Cruisers</button>
+            <button type="button" class="filter-pill" data-trail-filter="red" aria-pressed="false">Red Alpine</button>
+            <button type="button" class="filter-pill" data-trail-filter="black" aria-pressed="false">Black Steep</button>
+            <button type="button" class="filter-pill" data-trail-filter="offpiste" aria-pressed="false">Off-Piste</button>
+          </div>
+        </div>
+
+        <div class="trail-grid" id="trail-grid"></div>
+
+        <div class="route-tray" aria-live="polite">
+          <div>
+            <span class="eyebrow">My Ski Day Route</span>
+            <p id="route-names" style="margin-top:6px;font-weight:500;">Select any trail above to assemble your morning lap list.</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+            <span class="mono">Runs: <strong id="route-count">0</strong></span>
+            <span class="mono">Total Drop: <strong id="route-vertical">0 m</strong></span>
+            <button type="button" class="btn btn-ghost" id="route-clear">Clear Route</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pass-builder" aria-labelledby="builder-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Interactive Trip Calculator</span>
+            <h2 id="builder-heading">Alpine Pass, Rental &amp; Lesson Builder.</h2>
+          </div>
+          <p class="section-lead">Every adjustment recalculates multi-day tiers, 4+ skier family discounts, and local visitor tax in real time.</p>
+        </div>
+
+        <div class="builder-layout">
+          <form class="builder-form-card" id="trip-builder-form" onsubmit="return false;">
+            <div class="form-grid">
+              <div class="field">
+                <label for="tb-days">Ski Days (1–7)</label>
+                <select id="tb-days" name="days">
+                  <option value="1">1 Day</option>
+                  <option value="2">2 Days</option>
+                  <option value="3" selected>3 Days</option>
+                  <option value="4">4 Days (8% Pass Discount)</option>
+                  <option value="5">5 Days (8% Pass Discount)</option>
+                  <option value="6">6 Days (14% Pass Discount)</option>
+                  <option value="7">7 Days (14% Pass Discount)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="tb-pass">Lift Pass Tier</label>
+                <select id="tb-pass" name="passTier">
+                  <option value="all_mountain">All-Mountain Pass (CHF 78/d)</option>
+                  <option value="glacier_fast">Glacier Fast-Track (CHF 98/d)</option>
+                  <option value="half_day">Morning Half-Day (CHF 52/d)</option>
+                </select>
+              </div>
+
+              <div class="field field--full">
+                <label>Party Size (4+ total skiers unlocks 8% family bundle discount)</label>
+                <div class="stepper-row">
+                  <div class="stepper-box">
+                    <span style="font-size:13px;color:var(--fg-muted);">Adults (18+)</span>
+                    <div class="stepper-controls">
+                      <button type="button" class="step-btn" data-step-target="adults" data-step-delta="-1" aria-label="Decrease adults">&minus;</button>
+                      <span class="step-val" id="val-adults">2</span>
+                      <button type="button" class="step-btn" data-step-target="adults" data-step-delta="1" aria-label="Increase adults">+</button>
+                    </div>
+                  </div>
+                  <div class="stepper-box">
+                    <span style="font-size:13px;color:var(--fg-muted);">Youth (13–17)</span>
+                    <div class="stepper-controls">
+                      <button type="button" class="step-btn" data-step-target="youth" data-step-delta="-1" aria-label="Decrease youth">&minus;</button>
+                      <span class="step-val" id="val-youth">0</span>
+                      <button type="button" class="step-btn" data-step-target="youth" data-step-delta="1" aria-label="Increase youth">+</button>
+                    </div>
+                  </div>
+                  <div class="stepper-box">
+                    <span style="font-size:13px;color:var(--fg-muted);">Children (6–12)</span>
+                    <div class="stepper-controls">
+                      <button type="button" class="step-btn" data-step-target="children" data-step-delta="-1" aria-label="Decrease children">&minus;</button>
+                      <span class="step-val" id="val-children">0</span>
+                      <button type="button" class="step-btn" data-step-target="children" data-step-delta="1" aria-label="Increase children">+</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="tb-rental">Ski &amp; Boot Rental Package</label>
+                <select id="tb-rental" name="rentalTier">
+                  <option value="none">Bringing Own Gear (CHF 0)</option>
+                  <option value="carve" selected>All-Mountain Carve (+CHF 42/d)</option>
+                  <option value="freeride">Powder Freeride Kit (+CHF 56/d)</option>
+                  <option value="kids_pack">Junior Progression (+CHF 26/d)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="tb-lesson">Ski School &amp; Guiding</label>
+                <select id="tb-lesson" name="lessonTier">
+                  <option value="none" selected>No Instruction (CHF 0)</option>
+                  <option value="group_clinic">Small-Group Technique Clinic (+CHF 95)</option>
+                  <option value="private_half">Private Instructor Half-Day (+CHF 260)</option>
+                  <option value="alpine_guide">Certified Off-Piste Guide (+CHF 390)</option>
+                </select>
+              </div>
+
+              <div class="field field--full">
+                <label>Mountain Add-Ons</label>
+                <div class="addon-grid">
+                  <label class="addon-label">
+                    <input type="checkbox" id="addon-locker" checked>
+                    <span><strong>Heated Boot Locker</strong><br><span class="mono" style="font-size:12px;color:var(--fg-muted);">CHF 14 / day</span></span>
+                  </label>
+                  <label class="addon-label">
+                    <input type="checkbox" id="addon-thermal">
+                    <span><strong>Thermal Spa Entry</strong><br><span class="mono" style="font-size:12px;color:var(--fg-muted);">CHF 48 / skier</span></span>
+                  </label>
+                  <label class="addon-label">
+                    <input type="checkbox" id="addon-transfer">
+                    <span><strong>Valley Rail Shuttle</strong><br><span class="mono" style="font-size:12px;color:var(--fg-muted);">CHF 90 flat</span></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <aside class="builder-summary-card" aria-live="polite">
+            <span class="eyebrow">Live Pass &amp; Gear Estimate</span>
+            <h3 id="out-days-label" style="margin-top:8px;font-size:24px;">3 Ski Days &middot; 2 Skiers</h3>
+
+            <div class="summary-lines tabular">
+              <div class="summary-line"><span>Lift Passes</span><span class="mono" id="out-pass-line">CHF 468</span></div>
+              <div class="summary-line"><span>Ski &amp; Boot Rentals</span><span class="mono" id="out-rental-line">CHF 252</span></div>
+              <div class="summary-line"><span>Instruction / Guiding</span><span class="mono" id="out-lesson-line">CHF 0</span></div>
+              <div class="summary-line"><span>Mountain Add-Ons</span><span class="mono" id="out-addons-line">CHF 42</span></div>
+              <div class="summary-line summary-line--discount" id="out-discount-row" style="display:none;"><span>Multi-Day &amp; Family Savings</span><span class="mono" id="out-discount-line">-CHF 0</span></div>
+              <div class="summary-line"><span>Valais Visitor Tax</span><span class="mono" id="out-tax-line">CHF 27</span></div>
+            </div>
+
+            <div class="summary-total">
+              <div>
+                <span style="display:block;font-size:13px;color:var(--fg-muted);">Estimated Mountain Total</span>
+                <span class="mono" id="out-per-day" style="font-size:13px;color:var(--fg-muted);">CHF 132 / skier / day</span>
+              </div>
+              <strong id="out-grand-total">CHF 789</strong>
+            </div>
+
+            <div class="advisor-note" id="out-advice">
+              Recommended sector: Timberline Larch Trees &amp; Sun Ridge for balanced cruising.
+            </div>
+
+            <button type="button" class="btn btn-primary" id="send-to-stay-btn" style="width:100%;">
+              Send Itinerary to Lodge Booking &rarr;
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-mark" style="margin-bottom:10px;">
+            <svg class="brand-svg" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M6 21L34 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="19" y="15" width="6" height="5" rx="1.2" fill="var(--accent)"/>
+  <path d="M7 33L16 19L22 26L27 20L34 33H7Z" fill="currentColor"/>
+</svg>
+            <span class="brand-text">
+              <span class="brand-name">Kaltenhorn</span>
+              <span class="brand-sub">High-Alpine Ski Domain</span>
+            </span>
+          </div>
+          <p style="color:var(--fg-muted);max-width:34ch;font-size:14px;">
+            Car-free alpine village at 1,720m rising to glacial bowls at 3,240m. Open daily from late November through April.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Resort Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">The Mountain & Snow Report</a></li>
+            <li><a href="runs.html">Trail Matrix & Lift Passes</a></li>
+            <li><a href="stay.html">Ski-In Chalets & Booking</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Mountain Desk</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:concierge@kaltenhorn-alpine.example">concierge@kaltenhorn-alpine.example</a></li>
+            <li><a href="tel:+41275550194">+41 27 555 01 94</a></li>
+            <li><span class="mono" style="display:inline-flex;align-items:center;min-height:44px;color:var(--fg-muted);">Gondola Hours: 08:15 – 16:45</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Elevation &amp; Access</h4>
+          <ul class="footer-links">
+            <li><span style="display:inline-flex;align-items:center;min-height:44px;color:var(--fg-muted);">Bahnstation Kaltenhorn, Valais</span></li>
+            <li><span style="display:inline-flex;align-items:center;min-height:44px;color:var(--fg-muted);">Electric Rail Transfer Every 30m</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kaltenhorn Alpine Resort. All sample resort data for demonstration.</span>
+        <span class="mono">46.1024&deg; N, 7.7491&deg; E · 3,240m</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
